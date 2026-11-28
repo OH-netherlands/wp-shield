@@ -5,7 +5,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /** @var array $s settings, @var array $log recent log entries (from WP_Shield_Admin::render_page) */
 ?>
 <div class="wrap wp-shield-wrap">
-	<h1><?php esc_html_e( 'WP Shield', 'wp-shield' ); ?></h1>
+	<h1><?php esc_html_e( 'Hubwall', 'wp-shield' ); ?></h1>
 	<p><?php esc_html_e( 'A lightweight, open-source firewall for this site. Version', 'wp-shield' ); ?> <?php echo esc_html( WP_SHIELD_VERSION ); ?></p>
 
 	<?php if ( isset( $_GET['updated'] ) ) : ?>

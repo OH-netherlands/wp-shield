@@ -1,4 +1,6 @@
-# WP Shield
+# Hubwall
+
+> Formerly called WP Shield. The repository, the plugin folder (`wp-shield`) and the text domain keep the old name for now so existing installs and links keep working.
 
 A lightweight, open-source Web Application Firewall (WAF) plugin for WordPress.
 No external service, no subscription — it runs entirely on your own server.
@@ -17,20 +19,20 @@ Built and maintained by [Opportunity Hub B.V.](https://www.opportunityhub.io).
 - **Login brute-force protection** — locks out an IP after too many failed
   logins within a window, for a configurable lockout period.
 - **Activity log** — the last 200 (configurable) blocked/flagged requests,
-  viewable under *Settings → WP Shield*.
+  viewable under *Settings → Hubwall*.
 
-All settings are under **Settings → WP Shield** in wp-admin.
+All settings are under **Settings → Hubwall** in wp-admin.
 
 ## Installation
 
 1. Download or clone this repository into `wp-content/plugins/wp-shield`.
-2. Activate **WP Shield** from the Plugins screen.
-3. Visit **Settings → WP Shield** to review the defaults and add your own
+2. Activate **Hubwall** from the Plugins screen.
+3. Visit **Settings → Hubwall** to review the defaults and add your own
    IP allowlist (e.g. your office/VPN IP) before enabling anything stricter.
 
 ### For stronger protection: run it as a must-use plugin
 
-As a normal plugin, WP Shield's checks run on WordPress's `init` hook —
+As a normal plugin, Hubwall's checks run on WordPress's `init` hook —
 after WordPress core has already parsed the request. For most sites that's
 plenty. If you want the firewall to run *before* WordPress core loads at
 all, copy `wp-shield.php` and the `includes/` folder into
@@ -41,9 +43,9 @@ allowlist first).
 
 ## Behind a reverse proxy / CDN (Cloudflare, etc.)
 
-By default WP Shield reads the visitor's IP from `REMOTE_ADDR`, which is
+By default Hubwall reads the visitor's IP from `REMOTE_ADDR`, which is
 correct unless your server sits behind a proxy or CDN. If it does, define
-this in `wp-config.php` so WP Shield reads the real visitor IP from the
+this in `wp-config.php` so Hubwall reads the real visitor IP from the
 `CF-Connecting-IP` / `X-Forwarded-For` header instead of your proxy's IP:
 
 ```php
