@@ -22,8 +22,8 @@ class WP_Shield_Admin {
 
 	public function add_menu() {
 		add_options_page(
-			__( 'WP Shield', 'wp-shield' ),
-			__( 'WP Shield', 'wp-shield' ),
+			__( 'Hubwall', 'wp-shield' ),
+			__( 'Hubwall', 'wp-shield' ),
 			'manage_options',
 			'wp-shield',
 			array( $this, 'render_page' )

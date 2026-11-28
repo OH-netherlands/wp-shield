@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: WP Shield
+ * Plugin Name: Hubwall
  * Plugin URI:  https://github.com/OH-netherlands/wp-shield
  * Description: A lightweight, open-source Web Application Firewall (WAF) for WordPress. Request-level firewall rules, rate limiting, bad-bot blocking and brute-force login protection — no external service required.
  * Version:     0.1.0
@@ -63,7 +63,7 @@ register_activation_hook( __FILE__, function () {
 } );
 
 /**
- * Boot the modules as early as possible. WP Shield runs as a normal plugin,
+ * Boot the modules as early as possible. Hubwall runs as a normal plugin,
  * so it loads after WordPress core has already parsed the request — see the
  * README for how to promote it to a must-use plugin for earlier protection.
  */

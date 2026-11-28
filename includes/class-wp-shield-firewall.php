@@ -98,7 +98,7 @@ class WP_Shield_Firewall {
 		WP_Shield_Logger::record( $reason, $context );
 
 		/**
-		 * Fires right before WP Shield blocks a request. A theme or
+		 * Fires right before Hubwall blocks a request. A theme or
 		 * another plugin can hook this for its own alerting.
 		 */
 		do_action( 'wp_shield_blocked', $reason, $context );

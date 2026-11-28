@@ -1,4 +1,4 @@
-=== WP Shield ===
+=== Hubwall ===
 Contributors: opportunityhub
 Tags: security, firewall, waf, brute force, rate limiting
 Requires at least: 5.8
@@ -12,20 +12,23 @@ A lightweight, open-source Web Application Firewall (WAF) for WordPress. No exte
 
 == Description ==
 
-WP Shield blocks requests matching known-malicious patterns, rate-limits
+Hubwall blocks requests matching known-malicious patterns, rate-limits
 abusive visitors, blocks a conservative list of bad bots, and locks out
 brute-force login attempts — all running on your own server, with no
 subscription or external dependency.
 
-See Settings → WP Shield after activation.
+See Settings → Hubwall after activation.
 
 == Installation ==
 
 1. Upload the plugin to `wp-content/plugins/wp-shield`.
 2. Activate through the Plugins screen.
-3. Configure under Settings → WP Shield.
+3. Configure under Settings → Hubwall.
 
 == Changelog ==
+
+= Unreleased =
+* Renamed from WP Shield to Hubwall (display name only; folder and text domain are unchanged).
 
 = 0.1.0 =
 * Initial release: firewall rules, bad-bot blocking, rate limiting, login brute-force protection, activity log.
